@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>battlechess art sample</title>
+<style>:root{--bg:#1d1b22;--panel:#2a2733;--text:#eee;--muted:#aaa}*{box-sizing:border-box}body{background:var(--bg);color:var(--text);margin:0;padding:16px;font:14px/1.4 system-ui,sans-serif}h1{margin:0 0 4px;font-size:20px}h2{color:var(--muted);margin:22px 0 8px;font-size:15px;font-weight:600}p{color:var(--muted);margin:0}.row{flex-wrap:wrap;gap:12px;display:flex}figure{background:var(--panel);text-align:center;border-radius:6px;margin:0;padding:8px}figcaption{color:var(--muted);margin-top:4px;font-size:12px}canvas{image-rendering:pixelated;max-width:100%;height:auto;margin:0 auto;display:block}.pair{gap:4px;display:flex}.sw{align-items:center;gap:6px;width:170px;font-size:12px;display:flex}.sw i{border:1px solid #000;flex:none;width:20px;height:20px}#board{border:1px solid #000}</style>
+  <script type="module" crossorigin src="./assets/art-preview-RWKGKc9T.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/data-CN9by80Y.js">
+</head>
+<body>
+<h1>battlechess art sample</h1>
+<p>Original pixel art: 24 px tiles; mounted units and dragons 24x24, other units 16x16, drawn from character maps through a shared palette. Placeholder direction for approval.</p>
+
+<h2>Palette</h2>
+<div class="row" id="palette"></div>
+<h2>Team colours (palette swap)</h2>
+<div class="row" id="teams"></div>
+
+<h2>Terrain (4x): plain, woods, hills, road (horizontal and vertical), rough, fort</h2>
+<div class="row" id="tiles"></div>
+
+<h2>Moat, bridge and keep (4x)</h2>
+<div class="row" id="moat-tiles"></div>
+<h2>Keep corners built from the real tiles (3x)</h2>
+<div class="row" id="keep-corner"></div>
+
+<div id="families"></div>
+
+<h2>Mock board patch (3x)</h2>
+<canvas id="board"></canvas>
+
+</body>
+</html>

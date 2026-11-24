@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>battlechess</title>
+  <script type="module" crossorigin src="./assets/index-D7va4k3n.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/data-CN9by80Y.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BsUJ_Y9c.css">
+</head>
+<body>
+  <main id="app">
+    <section id="menu" class="menu">
+      <h1>battlechess</h1>
+      <p class="tag">In development</p>
+      <div class="modes">
+        <button id="start-computer" class="primary wide">Play the computer</button>
+        <button id="start-online" class="wide">Play online</button>
+        <div id="online-box" class="onlinebox" hidden>
+          <button id="online-create" class="primary wide">Create a match</button>
+          <form id="online-join" class="joinrow">
+            <input id="online-code" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Code" aria-label="Match code" />
+            <button type="submit">Join</button>
+          </form>
+          <p id="online-msg" class="small"></p>
+        </div>
+        <button id="start-two" class="wide">Local two-player (testing)</button>
+        <p class="small">Two-player shares one screen and has a pass-the-device screen between markets. Testing only.</p>
+      </div>
+    </section>
+
+    <section id="game" class="game" hidden>
+      <header class="topbar">
+        <strong class="brand">battlechess</strong>
+        <div id="clock" class="clock"></div>
+        <div class="topbtns">
+          <button id="btn-new">New match</button>
+          <button id="btn-menu">Menu</button>
+        </div>
+      </header>
+      <div id="banner" class="banner"></div>
+      <div id="conn" class="notice conn" hidden></div>
+      <div id="notice" class="notice" hidden></div>
+      <div class="layout">
+        <div class="boardwrap"><div id="board" class="board"></div></div>
+        <aside class="side">
+          <div id="panel"></div>
+          <details class="rules">
+            <summary>Rules</summary>
+            <div id="rules-body" class="rules-body"></div>
+          </details>
+          <h4 class="loghead">Log</h4>
+          <div id="log" class="log"></div>
+        </aside>
+      </div>
+      <div id="overlay" class="overlay" hidden>
+        <div class="card"><p id="ovMsg"></p><button id="ovBtn" class="primary"></button></div>
+      </div>
+      <div id="onlineOv" class="overlay" hidden>
+        <div class="card">
+          <p id="onMsg"></p>
+          <p id="onCode" class="code" hidden></p>
+          <button id="onCopy" class="primary" hidden>Copy link</button>
+          <button id="onLeave">Back to menu</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
