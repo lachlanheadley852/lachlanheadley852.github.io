@@ -4,9 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>battlechess</title>
-  <script type="module" crossorigin src="./assets/index-D7va4k3n.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/data-CN9by80Y.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BsUJ_Y9c.css">
+  <script type="module" crossorigin src="./assets/index-DSvjaq0F.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/board-C5R1KET5.js">
+  <link rel="modulepreload" crossorigin href="./assets/anim-COb4vTmw.js">
+  <link rel="modulepreload" crossorigin href="./assets/engine-BTS2Ly3T.js">
+  <link rel="stylesheet" crossorigin href="./assets/board-C43EIs4a.css">
 </head>
 <body>
   <main id="app">
@@ -27,6 +30,9 @@
         <button id="start-two" class="wide">Local two-player (testing)</button>
         <p class="small">Two-player shares one screen and has a pass-the-device screen between markets. Testing only.</p>
       </div>
+      <div class="musicctl menumusic"><button class="music-toggle" title="Background music (generated in your browser)">Music: on</button><input class="music-vol" type="range" min="0" max="100" step="1" value="40" aria-label="Music volume" /></div>
+      <p class="credit">Unit sprites: <a href="https://zerie.itch.io" target="_blank" rel="noopener">Tiny RPG Character Asset Pack by Zerie</a></p>
+      <p class="credit">Map tiles: <a href="https://winlu.itch.io/fantasy-overworld" target="_blank" rel="noopener">Winlu Fantasy Tileset - Overworld by WinLu</a></p>
     </section>
 
     <section id="game" class="game" hidden>
@@ -34,6 +40,8 @@
         <strong class="brand">battlechess</strong>
         <div id="clock" class="clock"></div>
         <div class="topbtns">
+          <span class="musicctl"><button class="music-toggle" title="Background music (generated in your browser)">Music: on</button><input class="music-vol" type="range" min="0" max="100" step="1" value="40" aria-label="Music volume" /></span>
+          <button id="btn-anim">Animations: on</button>
           <button id="btn-new">New match</button>
           <button id="btn-menu">Menu</button>
         </div>
