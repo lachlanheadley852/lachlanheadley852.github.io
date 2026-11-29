@@ -5,10 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>battlechess art sample</title>
 <style>:root{--bg:#1d1b22;--panel:#2a2733;--text:#eee;--muted:#aaa}*{box-sizing:border-box}body{background:var(--bg);color:var(--text);margin:0;padding:16px;font:14px/1.4 system-ui,sans-serif}h1{margin:0 0 4px;font-size:20px}h2{color:var(--muted);margin:22px 0 8px;font-size:15px;font-weight:600}p{color:var(--muted);margin:0}.row{flex-wrap:wrap;gap:12px;display:flex}figure{background:var(--panel);text-align:center;border-radius:6px;margin:0;padding:8px}figcaption{color:var(--muted);margin-top:4px;font-size:12px}canvas{image-rendering:pixelated;max-width:100%;height:auto;margin:0 auto;display:block}.pair{gap:4px;display:flex}.sw{align-items:center;gap:6px;width:170px;font-size:12px;display:flex}.sw i{border:1px solid #000;flex:none;width:20px;height:20px}#board{border:1px solid #000}</style>
-  <script type="module" crossorigin src="./assets/art-preview-f8bYlwVG.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="modulepreload" crossorigin href="./assets/board-CBNRLeCB.js">
-  <link rel="stylesheet" crossorigin href="./assets/board-Balvx9Hz.css">
+  <script type="module" crossorigin src="./assets/art-preview-C4tTO5tQ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/sound-CNbSE8lo.js">
+  <link rel="modulepreload" crossorigin href="./assets/sprites-BO3I4mYW.js">
+  <link rel="modulepreload" crossorigin href="./assets/panels-BN0IwaHV.js">
+  <link rel="modulepreload" crossorigin href="./assets/actionmenu-Bv8Ejk1m.js">
+  <link rel="stylesheet" crossorigin href="./assets/actionmenu-D9tHjuRn.css">
 </head>
 <body>
 <h1>battlechess art sample</h1>
@@ -38,7 +40,7 @@
 <h2>Action icons (original 16x16, drawn in code, shown 4x): the right-click action menu uses these</h2>
 <div class="row" id="actionicons"></div>
 
-<h2>Ailment icons (original 8x8, drawn in code, shown 8x): Burning, Bleeding, Stunned, Weakened, Asleep (the order they stack on a tile)</h2>
+<h2>Ailment icons (original 8x8, drawn in code, shown 8x): Burning, Bleeding, Stunned, Weakened, Petrified (the order they stack on a tile)</h2>
 <div class="row" id="ailmenticons"></div>
 
 <h2>Map reskin(Winlu Fantasy Tileset - Overworld, 48 px, 1:1): a generated board with every terrain type, both keeps with moat and bridge, and units</h2>
@@ -47,10 +49,22 @@
 <h2>Summoner (the pack Necromancer with a half-size scythe): Summoner, spider, a webbed enemy, a web tile and a tree tower with an archer on it</h2>
 <div class="boardwrap"><div id="summonerboard" class="board"></div></div>
 
+<h2>Giant spider (48 Pixel Fantasy Monsters pack, drawn at the game's 2x scale): every frame at 8x, Blue then Red, then a scripted board with the spider next to foot units</h2>
+<div id="spidercontact"></div>
+<div class="boardwrap"><div id="spiderboard" class="board"></div></div>
+
+<h2>Druid (P100): the Druid and its three forms (Werewolf and Werebear from the Tiny RPG pack, Treant from the 48 Pixel Fantasy Monsters pack), a rooted enemy, and the right-click menu</h2>
+<div id="druidcontact"></div>
+<div class="boardwrap"><div id="druidboard" class="board"></div></div>
+
 <h2>Mock board patch (3x)</h2>
 <canvas id="board"></canvas>
 
 <h2>Four facings (P83, 3x): every unit, Blue then Red, each facing right, down (front view), left, up (back view)</h2>
 <div class="row" id="facing" style="gap:10px"></div>
+
+<h2>Dragon Whelp (P116, 48 Pixel Fantasy Monsters dragon at 0.7x): every frame at 8x Blue then Red, idle facing right / front / left / back, and a board with the Whelp next to the Dragon and a foot unit</h2>
+<div id="whelpcontact"></div>
+<div class="boardwrap"><div id="whelpboard" class="board"></div></div>
 </body>
 </html>

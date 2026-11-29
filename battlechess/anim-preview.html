@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>battlechess animation preview</title>
 <style>.bar{flex-wrap:wrap;align-items:center;gap:6px;padding:8px 12px;display:flex}.bar .info{color:var(--muted);font-size:12px}</style>
-  <script type="module" crossorigin src="./assets/anim-preview-C_bcHPq-.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="modulepreload" crossorigin href="./assets/board-CBNRLeCB.js">
-  <link rel="modulepreload" crossorigin href="./assets/sound-BIYHDEQp.js">
-  <link rel="modulepreload" crossorigin href="./assets/actionmenu-DuFqOHjT.js">
-  <link rel="stylesheet" crossorigin href="./assets/board-Balvx9Hz.css">
+  <script type="module" crossorigin src="./assets/anim-preview-CyMI1F8g.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/sound-CNbSE8lo.js">
+  <link rel="modulepreload" crossorigin href="./assets/sprites-BO3I4mYW.js">
+  <link rel="modulepreload" crossorigin href="./assets/panels-BN0IwaHV.js">
+  <link rel="modulepreload" crossorigin href="./assets/actionmenu-Bv8Ejk1m.js">
+  <link rel="modulepreload" crossorigin href="./assets/banner-ofbEw4yq.js">
+  <link rel="stylesheet" crossorigin href="./assets/actionmenu-D9tHjuRn.css">
 </head>
 <body>
 <header class="topbar"><strong class="brand">animation preview (dev page)</strong>
@@ -18,6 +19,6 @@
 </header>
 <div class="bar" id="bar"></div>
 <div class="bar"><span class="info" id="info">Scripted views built by the engine, drawn by the real board renderer and animation player.</span></div>
-<div class="layout"><div class="boardwrap"><div id="board" class="board"></div></div></div>
+<div class="layout"><div class="boardcol"><div class="boardwrap"><div id="board" class="board"></div></div><div id="battleBanner" class="battle-banner" hidden></div></div></div>
 </body>
 </html>
