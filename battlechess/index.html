@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>battlechess</title>
-  <script type="module" crossorigin src="./assets/index-v9JzDugv.js"></script>
+  <script type="module" crossorigin src="./assets/index-CqBT9w3r.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/sound-CNbSE8lo.js">
-  <link rel="modulepreload" crossorigin href="./assets/sprites-BO3I4mYW.js">
-  <link rel="modulepreload" crossorigin href="./assets/panels-BN0IwaHV.js">
-  <link rel="modulepreload" crossorigin href="./assets/actionmenu-Bv8Ejk1m.js">
-  <link rel="modulepreload" crossorigin href="./assets/banner-ofbEw4yq.js">
+  <link rel="modulepreload" crossorigin href="./assets/sprites-DIcJQ0uA.js">
+  <link rel="modulepreload" crossorigin href="./assets/panels-CzkSUm-8.js">
+  <link rel="modulepreload" crossorigin href="./assets/actionmenu-CcixomCC.js">
+  <link rel="modulepreload" crossorigin href="./assets/banner-B-dpbhwf.js">
   <link rel="modulepreload" crossorigin href="./assets/engine-6p6YIuSl.js">
-  <link rel="modulepreload" crossorigin href="./assets/unitinfo-DrIzpkSW.js">
-  <link rel="stylesheet" crossorigin href="./assets/actionmenu-D9tHjuRn.css">
+  <link rel="modulepreload" crossorigin href="./assets/unitinfo-BJ51UG85.js">
+  <link rel="stylesheet" crossorigin href="./assets/actionmenu-CZRFc3GV.css">
 </head>
 <body>
   <main id="app">
@@ -30,6 +30,15 @@
           </form>
           <p id="online-msg" class="small"></p>
         </div>
+        <button id="start-online2" class="wide">Online 2v2</button>
+        <div id="online2-box" class="onlinebox" hidden>
+          <button id="online2-create" class="primary wide">Create a 2v2 match</button>
+          <form id="online2-join" class="joinrow">
+            <input id="online2-code" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Code" aria-label="2v2 match code" />
+            <button type="submit">Join</button>
+          </form>
+          <p id="online2-msg" class="small">Two teams of two. The creator shares the code; each player picks a seat.</p>
+        </div>
         <button id="start-two" class="wide">Local two-player (testing)</button>
         <p class="small">Two-player shares one screen and has a pass-the-device screen between markets. Testing only.</p>
       </div>
@@ -42,6 +51,7 @@
 
     <section id="game" class="game" hidden>
       <div id="scoreboard" class="scoreboard" aria-label="Score"></div>
+      <div id="seatclocks" class="seatclocks" aria-label="Clocks" hidden></div>
       <header class="topbar">
         <strong class="brand">battlechess</strong>
         <div id="clock" class="clock"></div>
@@ -80,6 +90,7 @@
         <div class="card">
           <p id="onMsg"></p>
           <p id="onCode" class="code" hidden></p>
+          <div id="onSeats" class="seatpick" hidden></div>
           <button id="onCopy" class="primary" hidden>Copy link</button>
           <button id="onLeave">Back to menu</button>
         </div>
