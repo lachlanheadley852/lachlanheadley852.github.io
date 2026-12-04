@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>battlechess</title>
-  <script type="module" crossorigin src="./assets/index-CqBT9w3r.js"></script>
+  <script type="module" crossorigin src="./assets/index-Ck1phf8g.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/sound-CNbSE8lo.js">
-  <link rel="modulepreload" crossorigin href="./assets/sprites-DIcJQ0uA.js">
-  <link rel="modulepreload" crossorigin href="./assets/panels-CzkSUm-8.js">
-  <link rel="modulepreload" crossorigin href="./assets/actionmenu-CcixomCC.js">
-  <link rel="modulepreload" crossorigin href="./assets/banner-B-dpbhwf.js">
+  <link rel="modulepreload" crossorigin href="./assets/sprites-CVFL-8Zv.js">
+  <link rel="modulepreload" crossorigin href="./assets/panels-BzULk5nK.js">
+  <link rel="modulepreload" crossorigin href="./assets/actionmenu-oVkmKBh9.js">
+  <link rel="modulepreload" crossorigin href="./assets/banner-BPQDpb99.js">
   <link rel="modulepreload" crossorigin href="./assets/engine-6p6YIuSl.js">
-  <link rel="modulepreload" crossorigin href="./assets/unitinfo-BJ51UG85.js">
-  <link rel="stylesheet" crossorigin href="./assets/actionmenu-CZRFc3GV.css">
+  <link rel="modulepreload" crossorigin href="./assets/unitinfo-B0YvGGvC.js">
+  <link rel="stylesheet" crossorigin href="./assets/actionmenu-CoMMUFil.css">
 </head>
 <body>
   <main id="app">
@@ -39,6 +39,7 @@
           </form>
           <p id="online2-msg" class="small">Two teams of two. The creator shares the code; each player picks a seat.</p>
         </div>
+        <button id="start-guide" class="wide">How to play</button>
         <button id="start-two" class="wide">Local two-player (testing)</button>
         <p class="small">Two-player shares one screen and has a pass-the-device screen between markets. Testing only.</p>
       </div>
@@ -55,6 +56,7 @@
       <header class="topbar">
         <strong class="brand">battlechess</strong>
         <div id="clock" class="clock"></div>
+        <button id="btn-pause" class="pausebtn" hidden>Pause</button>
         <div class="topbtns">
           <span class="musicctl"><button class="music-toggle" title="Background music (generated in your browser)">Music: on</button><input class="music-vol" type="range" min="0" max="100" step="1" value="40" aria-label="Music volume" /></span>
           <span class="sfxctl"><button class="sfx-toggle" title="Interface sounds (generated in your browser)">Sound: on</button><input class="sfx-vol" type="range" min="0" max="100" step="1" value="50" aria-label="Sound effects volume" /><button class="voice-toggle" title="Unit voices and speech bubbles">Voices: on</button></span>
@@ -70,6 +72,8 @@
         <div class="boardcol">
           <div class="boardwrap"><div id="board" class="board"></div></div>
           <div id="battleBanner" class="battle-banner" hidden></div>
+          <div id="pauseBanner" class="pause-banner" hidden></div>
+          <div id="pausePrompt" class="pause-prompt" role="alert" hidden></div>
           <div id="marketOv" class="marketov" hidden></div>
           <button id="marketToggle" class="markettoggle primary" data-ui="toggleMarket" hidden>Show board</button>
         </div>
@@ -91,7 +95,9 @@
           <p id="onMsg"></p>
           <p id="onCode" class="code" hidden></p>
           <div id="onSeats" class="seatpick" hidden></div>
+          <button id="onReady" class="primary" hidden>Ready</button>
           <button id="onCopy" class="primary" hidden>Copy link</button>
+          <div id="onExtra" class="lobby-extra" hidden><button id="onGuide" type="button">How to play</button></div>
           <button id="onLeave">Back to menu</button>
         </div>
       </div>
