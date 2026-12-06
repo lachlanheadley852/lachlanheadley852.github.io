@@ -1,0 +1,1 @@
+export{r as unitInfoHtml}from"./unitinfo-BR2brWSv.js";

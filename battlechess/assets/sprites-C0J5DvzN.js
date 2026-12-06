@@ -1,1 +1,0 @@
-export{n as actionIconUrl,h as petrifyIconUrl}from"./sprites-BS6_vVsd.js";
