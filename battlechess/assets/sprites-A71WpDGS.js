@@ -1,1 +1,0 @@
-export{r as actionIconUrl,g as petrifyIconUrl}from"./sprites-CR4kwURl.js";
