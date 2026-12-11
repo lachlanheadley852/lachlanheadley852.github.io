@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>battlechess</title>
-  <script type="module" crossorigin src="./assets/index-CiDjZGM4.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/sound-CyNlkoPM.js">
-  <link rel="modulepreload" crossorigin href="./assets/sprites-z0dz_pN6.js">
-  <link rel="modulepreload" crossorigin href="./assets/panels-B7RsjZC8.js">
-  <link rel="modulepreload" crossorigin href="./assets/actionmenu-D9xciml0.js">
-  <link rel="modulepreload" crossorigin href="./assets/banner---D5J7FN.js">
-  <link rel="modulepreload" crossorigin href="./assets/engine-Bzj8glJ4.js">
-  <link rel="modulepreload" crossorigin href="./assets/unitinfo-bO9j7b5c.js">
-  <link rel="stylesheet" crossorigin href="./assets/actionmenu-DGfBAqBs.css">
+  <script type="module" crossorigin src="./assets/index-CPK_w4cR.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/sound-Bx3pQDM1.js">
+  <link rel="modulepreload" crossorigin href="./assets/sprites-ULkHAc4F.js">
+  <link rel="modulepreload" crossorigin href="./assets/panels-CANuRCmc.js">
+  <link rel="modulepreload" crossorigin href="./assets/actionmenu-BVNvB3JP.js">
+  <link rel="modulepreload" crossorigin href="./assets/banner-gSctYcIl.js">
+  <link rel="modulepreload" crossorigin href="./assets/engine-CfvIFdv7.js">
+  <link rel="modulepreload" crossorigin href="./assets/unitinfo-by9gLh5u.js">
+  <link rel="stylesheet" crossorigin href="./assets/actionmenu-CBisU2G1.css">
 </head>
 <body>
   <main id="app">
@@ -54,6 +54,7 @@
 
     <section id="game" class="game" hidden>
       <div id="scoreboard" class="scoreboard" aria-label="Score"></div>
+      <div id="holdBadge" class="hold-badge" hidden></div>
       <div id="seatclocks" class="seatclocks" aria-label="Clocks" hidden></div>
       <header class="topbar">
         <strong class="brand">battlechess</strong>
@@ -74,6 +75,8 @@
         <div class="boardcol">
           <div class="boardwrap"><div id="board" class="board"></div></div>
           <div id="battleBanner" class="battle-banner" hidden></div>
+          <div id="captureBig" class="capture-big" hidden></div>
+          <div id="captureToast" class="capture-toast" hidden></div>
           <div id="pauseBanner" class="pause-banner" hidden></div>
           <div id="pausePrompt" class="pause-prompt" role="alert" hidden></div>
           <div id="marketOv" class="marketov" hidden></div>
