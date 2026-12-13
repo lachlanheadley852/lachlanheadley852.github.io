@@ -1,1 +1,0 @@
-export{r as unitInfoHtml}from"./unitinfo-DSg0U8sA.js";
