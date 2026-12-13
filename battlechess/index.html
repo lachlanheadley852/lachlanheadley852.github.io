@@ -4,16 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>battlechess</title>
-  <script type="module" crossorigin src="./assets/index-CUG_xmhS.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/sound-fWH_j4I_.js">
-  <link rel="modulepreload" crossorigin href="./assets/sprites-C1sQB4Is.js">
-  <link rel="modulepreload" crossorigin href="./assets/panels-D9LOLQnF.js">
-  <link rel="modulepreload" crossorigin href="./assets/actionmenu-BzqJL8GW.js">
-  <link rel="modulepreload" crossorigin href="./assets/view-DLuDKuN2.js">
-  <link rel="modulepreload" crossorigin href="./assets/engine-BdIe3DFs.js">
-  <link rel="modulepreload" crossorigin href="./assets/unitinfo-PWprJi8z.js">
-  <link rel="stylesheet" crossorigin href="./assets/actionmenu-C7Y6cm_O.css">
-  <link rel="stylesheet" crossorigin href="./assets/index-htcC_qBY.css">
+  <script type="module" crossorigin src="./assets/index-BwZJvo7j.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/data-g93aDRQU.js">
+  <link rel="modulepreload" crossorigin href="./assets/sound-DRE4Bfjh.js">
+  <link rel="modulepreload" crossorigin href="./assets/sprites-B5RuLhHc.js">
+  <link rel="modulepreload" crossorigin href="./assets/panels-DMrKZ3E7.js">
+  <link rel="modulepreload" crossorigin href="./assets/actionmenu-DUK_mzBw.js">
+  <link rel="modulepreload" crossorigin href="./assets/view-DVUPxPhB.js">
+  <link rel="modulepreload" crossorigin href="./assets/engine-Bx4608LR.js">
+  <link rel="modulepreload" crossorigin href="./assets/unitinfo-B-1mr-sn.js">
+  <link rel="stylesheet" crossorigin href="./assets/actionmenu-DpU6mNtj.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BtTGI2V-.css">
 </head>
 <body>
   <main id="app">
@@ -47,12 +48,6 @@
       </div>
       <div class="musicctl menumusic"><button class="music-toggle" title="Background music (generated in your browser)">Music: on</button><input class="music-vol" type="range" min="0" max="100" step="1" value="40" aria-label="Music volume" /></div>
       <div class="sfxctl menusfx"><button class="sfx-toggle" title="Interface sounds (generated in your browser)">Sound: on</button><input class="sfx-vol" type="range" min="0" max="100" step="1" value="50" aria-label="Sound effects volume" /><button class="voice-toggle" title="Unit voices and speech bubbles">Voices: on</button></div>
-      <p class="credit">Unit sprites: <a href="https://zerie.itch.io" target="_blank" rel="noopener">Tiny RPG Character Asset Pack by Zerie</a></p>
-      <p class="credit">Map tiles: <a href="https://winlu.itch.io/fantasy-overworld" target="_blank" rel="noopener">Winlu Fantasy Tileset - Overworld by WinLu</a></p>
-      <p class="credit">Giant spider and Treant: 48 Pixel Fantasy Monsters</p>
-      <p class="credit">Snowfall: <a href="https://stonecastle.itch.io/pixel-art-snowflakes" target="_blank" rel="noopener">Pixel Art Snowflakes by muyuta (Stone Castle Lab)</a></p>
-      <p class="credit">Meteors: Pixel Skill VFX 64 - Starfall</p>
-      <p class="credit">Snow and wind: Weather &amp; Sky by LumioLab</p>
     </section>
 
     <section id="game" class="game" hidden>
@@ -75,19 +70,29 @@
       <div id="banner" class="banner"></div>
       <div id="conn" class="notice conn" hidden></div>
       <div id="notice" class="notice" hidden></div>
-      <div class="layout">
+      <div id="layout" class="layout">
+        <div id="leftcol" class="sidecol left">
+          <div class="rail">
+            <div id="sidecard0" class="sidecard p0" aria-label="Player 1 points and time"></div>
+            <div id="deployTimer" class="deploy-timer" title="Time left to place your units" hidden><small>Placement</small><b></b></div>
+          </div>
+          <div id="panel" class="panelcol"></div>
+        </div>
         <div class="boardcol">
           <div class="boardwrap"><div id="board" class="board"></div></div>
           <div id="battleBanner" class="battle-banner" hidden></div>
           <div id="captureBig" class="capture-big" hidden></div>
-          <div id="captureToast" class="capture-toast" hidden></div>
           <div id="pauseBanner" class="pause-banner" hidden></div>
           <div id="pausePrompt" class="pause-prompt" role="alert" hidden></div>
           <div id="marketOv" class="marketov" hidden></div>
+          <div id="colorOv" class="marketov colorov" hidden></div>
           <button id="marketToggle" class="markettoggle primary" data-ui="toggleMarket" hidden>Show board</button>
         </div>
+        <div id="rightcol" class="sidecol right">
+          <div class="rail">
+            <div id="sidecard1" class="sidecard p1" aria-label="Player 2 points and time"></div>
+          </div>
         <aside class="side">
-          <div id="panel"></div>
           <details class="rules">
             <summary>Rules</summary>
             <div id="rules-body" class="rules-body"></div>
@@ -95,6 +100,12 @@
           <h4 class="loghead">Log</h4>
           <div id="log" class="log"></div>
         </aside>
+        </div>
+      </div>
+      <div id="endPrompt" class="end-prompt" role="alertdialog" aria-labelledby="endPromptText" hidden>
+        <b id="endPromptText"></b>
+        <small id="endPromptHint"></small>
+        <div><button class="primary" data-act='{"type":"endTurn"}'>Yes</button><button data-ui="endPromptNo">No</button></div>
       </div>
       <div id="overlay" class="overlay" hidden>
         <div class="card"><p id="ovMsg"></p><button id="ovBtn" class="primary"></button></div>
@@ -111,6 +122,14 @@
         </div>
       </div>
     </section>
+    <footer class="credits" aria-label="Art credits">
+      <p class="credit">Unit sprites: <a href="https://zerie.itch.io" target="_blank" rel="noopener">Tiny RPG Character Asset Pack by Zerie</a></p>
+      <p class="credit">Map tiles: <a href="https://winlu.itch.io/fantasy-overworld" target="_blank" rel="noopener">Winlu Fantasy Tileset - Overworld by WinLu</a></p>
+      <p class="credit">Giant spider and Treant: 48 Pixel Fantasy Monsters</p>
+      <p class="credit">Snowfall: <a href="https://stonecastle.itch.io/pixel-art-snowflakes" target="_blank" rel="noopener">Pixel Art Snowflakes by muyuta (Stone Castle Lab)</a></p>
+      <p class="credit">Meteors: Pixel Skill VFX 64 - Starfall</p>
+      <p class="credit">Snow and wind: Weather &amp; Sky by LumioLab</p>
+    </footer>
   </main>
 </body>
 </html>
