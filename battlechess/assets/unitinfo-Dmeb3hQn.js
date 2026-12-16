@@ -1,0 +1,1 @@
+export{r as unitInfoHtml}from"./unitinfo-BrKbyGu9.js";

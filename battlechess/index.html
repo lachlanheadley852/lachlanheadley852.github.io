@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>battlechess</title>
-  <script type="module" crossorigin src="./assets/index-D3rJU_3e.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/data-BPET81a2.js">
-  <link rel="modulepreload" crossorigin href="./assets/sound-w9ODKWx-.js">
-  <link rel="modulepreload" crossorigin href="./assets/sprites-BwOzcNyh.js">
-  <link rel="modulepreload" crossorigin href="./assets/panels-BFRkdMFB.js">
-  <link rel="modulepreload" crossorigin href="./assets/actionmenu-Ds7QZgd1.js">
-  <link rel="modulepreload" crossorigin href="./assets/view-BLfEwMcE.js">
-  <link rel="modulepreload" crossorigin href="./assets/engine-P2M73W1T.js">
-  <link rel="modulepreload" crossorigin href="./assets/unitinfo-wozsuMGF.js">
-  <link rel="stylesheet" crossorigin href="./assets/actionmenu-Dcwvdd3h.css">
+  <script type="module" crossorigin src="./assets/index-CsPBufJC.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/data-BqjWktq9.js">
+  <link rel="modulepreload" crossorigin href="./assets/sound-A1gjhd1Q.js">
+  <link rel="modulepreload" crossorigin href="./assets/sprites-CxzaLvLP.js">
+  <link rel="modulepreload" crossorigin href="./assets/panels-82sRmeCK.js">
+  <link rel="modulepreload" crossorigin href="./assets/actionmenu-BXDezoj4.js">
+  <link rel="modulepreload" crossorigin href="./assets/view-Cqcm2_tL.js">
+  <link rel="modulepreload" crossorigin href="./assets/engine-DrPmF3-k.js">
+  <link rel="modulepreload" crossorigin href="./assets/unitinfo-BrKbyGu9.js">
+  <link rel="stylesheet" crossorigin href="./assets/actionmenu-B-XgXQA_.css">
   <link rel="stylesheet" crossorigin href="./assets/index-BtTGI2V-.css">
 </head>
 <body>
@@ -42,6 +42,7 @@
           <p id="online2-msg" class="small">Two teams of two. The creator shares the code; each player picks a seat.</p>
         </div>
         <button id="start-guide" class="wide">How to play</button>
+        <button id="start-tutorial" class="wide">Tutorial: Swap</button>
         <button id="start-handbook" class="wide">Handbook</button>
         <button id="start-two" class="wide">Local two-player (testing)</button>
         <p class="small">Two-player shares one screen and has a pass-the-device screen between markets. Testing only.</p>
@@ -70,6 +71,7 @@
       <div id="banner" class="banner"></div>
       <div id="conn" class="notice conn" hidden></div>
       <div id="notice" class="notice" hidden></div>
+      <div id="tutCard" class="tutcard" role="status" aria-live="polite" hidden></div>
       <div id="layout" class="layout">
         <div id="leftcol" class="sidecol left">
           <div class="rail">
@@ -101,6 +103,10 @@
           <div id="log" class="log"></div>
         </aside>
         </div>
+      </div>
+      <div id="movesPrompt" class="end-prompt" role="alertdialog" aria-labelledby="movesPromptText" hidden>
+        <b id="movesPromptText"></b>
+        <div><button class="primary" data-ui="movesYes">Yes, end turn</button><button data-ui="movesNo">No</button></div>
       </div>
       <div id="endPrompt" class="end-prompt" role="alertdialog" aria-labelledby="endPromptText" hidden>
         <b id="endPromptText"></b>
