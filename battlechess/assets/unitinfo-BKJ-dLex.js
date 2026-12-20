@@ -1,0 +1,1 @@
+export{r as unitInfoHtml}from"./unitinfo-BcDh3ZU7.js";
