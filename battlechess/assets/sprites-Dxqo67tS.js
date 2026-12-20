@@ -1,1 +1,0 @@
-export{i as actionIconUrl,v as petrifyIconUrl}from"./sprites-C4P_oVw8.js";
